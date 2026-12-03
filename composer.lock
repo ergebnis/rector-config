@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e7e73a066445e07e4df84cea65b075fb",
+    "content-hash": "711cab3903fffe2b0338c37e00fad965",
     "packages": [
         {
             "name": "ergebnis/rector-rules",
@@ -1358,16 +1358,16 @@
         },
         {
             "name": "ergebnis/php-cs-fixer-config",
-            "version": "6.67.0",
+            "version": "6.68.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/php-cs-fixer-config.git",
-                "reference": "c6271deab5a33557d649256f1f9998516dd2eb38"
+                "reference": "dd3daf94b270f7342ef615de3d6f9669dd9ac323"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/php-cs-fixer-config/zipball/c6271deab5a33557d649256f1f9998516dd2eb38",
-                "reference": "c6271deab5a33557d649256f1f9998516dd2eb38",
+                "url": "https://api.github.com/repos/ergebnis/php-cs-fixer-config/zipball/dd3daf94b270f7342ef615de3d6f9669dd9ac323",
+                "reference": "dd3daf94b270f7342ef615de3d6f9669dd9ac323",
                 "shasum": ""
             },
             "require": {
@@ -1398,7 +1398,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "6.67-dev"
+                    "dev-main": "6.68-dev"
                 },
                 "composer-normalize": {
                     "indent-size": 2,
@@ -1428,7 +1428,7 @@
                 "security": "https://github.com/ergebnis/php-cs-fixer-config/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/php-cs-fixer-config"
             },
-            "time": "2026-11-24T15:48:58+00:00"
+            "time": "2026-11-25T08:56:17+00:00"
         },
         {
             "name": "ergebnis/phpstan-rules",
@@ -1841,16 +1841,16 @@
         },
         {
             "name": "fidry/cpu-core-counter",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/theofidry/cpu-core-counter.git",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032",
+                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc",
                 "shasum": ""
             },
             "require": {
@@ -1891,7 +1891,7 @@
             ],
             "support": {
                 "issues": "https://github.com/theofidry/cpu-core-counter/issues",
-                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1"
+                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0"
             },
             "funding": [
                 {
@@ -1899,7 +1899,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-29T22:11:39+00:00"
+            "time": "2026-12-02T09:50:32+00:00"
         },
         {
             "name": "friendsofphp/php-cs-fixer",
