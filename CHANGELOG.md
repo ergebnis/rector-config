@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`0.5.0...main`][0.5.0...main].
 
+### Changed
+
+- Required `rector/rector:~2.9.3`, disabled the `Rector\Pest` rules, and removed the deprecated `Rector\PHPUnit\CodeQuality\Rector\ClassMethod\EntityDocumentCreateMockToDirectNewRector` in all rule sets ([#100]), by [@localheinz]
+
 ## [`0.5.0`][0.5.0]
 
 For a full diff see [`0.4.0...0.5.0`][0.4.0...0.5.0].
@@ -129,5 +133,6 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [#79]: https://github.com/ergebnis/rector-config/pull/79
 [#80]: https://github.com/ergebnis/rector-config/pull/80
 [#81]: https://github.com/ergebnis/rector-config/pull/81
+[#100]: https://github.com/ergebnis/rector-config/pull/100
 
 [@localheinz]: https://github.com/localheinz
