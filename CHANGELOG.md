@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`0.6.0...main`][0.6.0...main].
 
+### Changed
+
+- Required `rector/rector:~2.9.4` ([#102]), by [@localheinz]
+
 ## [`0.6.0`][0.6.0]
 
 For a full diff see [`0.5.0...0.6.0`][0.5.0...0.6.0].
@@ -140,5 +144,6 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [#80]: https://github.com/ergebnis/rector-config/pull/80
 [#81]: https://github.com/ergebnis/rector-config/pull/81
 [#100]: https://github.com/ergebnis/rector-config/pull/100
+[#102]: https://github.com/ergebnis/rector-config/pull/102
 
 [@localheinz]: https://github.com/localheinz
