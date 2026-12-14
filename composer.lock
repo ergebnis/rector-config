@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "01b5fbaadfd0494be9426b3424aae3d0",
+    "content-hash": "e43f4a39917489ba6385d6709bb62b42",
     "packages": [
         {
             "name": "ergebnis/rector-rules",
