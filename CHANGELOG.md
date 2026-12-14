@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`0.6.1...main`][0.6.1...main].
 
+### Changed
+
+- Required `rector/rector:~2.9.5`, disabled `Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DataProviderAnnotationToCodeceptionAttributeRector`, and removed the deprecated `Rector\CodeQuality\Rector\ClassMethod\LocallyCalledStaticMethodToNonStaticRector`, `Rector\CodingStyle\Rector\ClassLike\NewlineBetweenClassLikeStmtsRector`, `Rector\CodingStyle\Rector\ClassMethod\NewlineBeforeNewAssignSetRector`, `Rector\Php73\Rector\String_\SensitiveHereNowDocRector`, `Rector\Php84\Rector\MethodCall\NewMethodCallWithoutParenthesesRector`, and `Rector\PHPUnit\CodeQuality\Rector\MethodCall\AssertEqualsOrAssertSameFloatParameterToSpecificMethodsTypeRector` in all rule sets ([#106]), by [@localheinz]
+
 ## [`0.6.1`][0.6.1]
 
 For a full diff see [`0.6.0...0.6.1`][0.6.0...0.6.1].
@@ -151,5 +155,6 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [#81]: https://github.com/ergebnis/rector-config/pull/81
 [#100]: https://github.com/ergebnis/rector-config/pull/100
 [#102]: https://github.com/ergebnis/rector-config/pull/102
+[#106]: https://github.com/ergebnis/rector-config/pull/106
 
 [@localheinz]: https://github.com/localheinz
