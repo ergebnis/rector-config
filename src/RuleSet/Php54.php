@@ -214,6 +214,7 @@ final class Php54
                 Rector\EarlyReturn\Rector\Return_\PreparedValueToEarlyReturnRector::class => true,
                 Rector\Instanceof_\Rector\Ternary\FlipNegatedTernaryInstanceofRector::class => true,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DataProviderAnnotationToAttributeRector::class => false,
+                Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DataProviderAnnotationToCodeceptionAttributeRector::class => false,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DependsAnnotationWithValueToAttributeRector::class => false,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\TestWithAnnotationToAttributeRector::class => false,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\Class_\AnnotationWithValueToAttributeRector::class => false,
