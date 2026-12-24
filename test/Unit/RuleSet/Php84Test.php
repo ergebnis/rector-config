@@ -140,6 +140,7 @@ final class Php84Test extends AbstractRuleSetTestCase
             Rector\CodingStyle\Rector\Closure\ClosureDelegatingCallToFirstClassCallableRector::class => true,
             Rector\CodingStyle\Rector\FuncCall\CallUserFuncArrayToVariadicRector::class => true,
             Rector\CodingStyle\Rector\FuncCall\CallUserFuncToMethodCallRector::class => true,
+            Rector\CodingStyle\Rector\FuncCall\CanonicalHeaderNameRector::class => false,
             Rector\CodingStyle\Rector\FuncCall\ClosureFromCallableToFirstClassCallableRector::class => true,
             Rector\CodingStyle\Rector\FuncCall\ConsistentImplodeRector::class => true,
             Rector\CodingStyle\Rector\FuncCall\FunctionFirstClassCallableRector::class => true,

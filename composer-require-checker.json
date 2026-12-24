@@ -80,6 +80,7 @@
     "Rector\\CodingStyle\\Rector\\Closure\\ClosureDelegatingCallToFirstClassCallableRector",
     "Rector\\CodingStyle\\Rector\\FuncCall\\CallUserFuncArrayToVariadicRector",
     "Rector\\CodingStyle\\Rector\\FuncCall\\CallUserFuncToMethodCallRector",
+    "Rector\\CodingStyle\\Rector\\FuncCall\\CanonicalHeaderNameRector",
     "Rector\\CodingStyle\\Rector\\FuncCall\\ClosureFromCallableToFirstClassCallableRector",
     "Rector\\CodingStyle\\Rector\\FuncCall\\ConsistentImplodeRector",
     "Rector\\CodingStyle\\Rector\\FuncCall\\FunctionFirstClassCallableRector",

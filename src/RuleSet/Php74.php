@@ -127,6 +127,7 @@ final class Php74
                 Rector\CodingStyle\Rector\Closure\ClosureDelegatingCallToFirstClassCallableRector::class => false,
                 Rector\CodingStyle\Rector\FuncCall\CallUserFuncArrayToVariadicRector::class => true,
                 Rector\CodingStyle\Rector\FuncCall\CallUserFuncToMethodCallRector::class => true,
+                Rector\CodingStyle\Rector\FuncCall\CanonicalHeaderNameRector::class => false,
                 Rector\CodingStyle\Rector\FuncCall\ClosureFromCallableToFirstClassCallableRector::class => false,
                 Rector\CodingStyle\Rector\FuncCall\ConsistentImplodeRector::class => true,
                 Rector\CodingStyle\Rector\FuncCall\FunctionFirstClassCallableRector::class => false,
