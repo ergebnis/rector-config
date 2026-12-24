@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`0.7.0...main`][0.7.0...main].
 
+### Changed
+
+- Required `rector/rector:~2.9.7`, disabled `Rector\CodingStyle\Rector\FuncCall\CanonicalHeaderNameRector`, and removed the deprecated `Rector\CodingStyle\Rector\Catch_\CatchExceptionNameMatchingTypeRector`, `Rector\DeadCode\Rector\MethodCall\RemoveNullArgOnNullDefaultParamRector`, and `Rector\DeadCode\Rector\MethodCall\RemoveNullNamedArgOnNullDefaultParamRector` in all rule sets ([#111]), by [@localheinz]
+
 ## [`0.7.0`][0.7.0]
 
 For a full diff see [`0.6.1...0.7.0`][0.6.1...0.7.0].
@@ -162,5 +166,6 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [#100]: https://github.com/ergebnis/rector-config/pull/100
 [#102]: https://github.com/ergebnis/rector-config/pull/102
 [#106]: https://github.com/ergebnis/rector-config/pull/106
+[#111]: https://github.com/ergebnis/rector-config/pull/111
 
 [@localheinz]: https://github.com/localheinz
