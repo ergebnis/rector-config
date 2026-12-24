@@ -6,7 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased
 
-For a full diff see [`0.7.0...main`][0.7.0...main].
+For a full diff see [`0.8.0...main`][0.8.0...main].
+
+## [`0.8.0`][0.8.0]
+
+For a full diff see [`0.7.0...0.8.0`][0.7.0...0.8.0].
 
 ### Changed
 
@@ -129,7 +133,9 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [0.6.1]: https://github.com/ergebnis/rector-config/releases/tag/0.6.1
 [0.6.1...0.7.0]: https://github.com/ergebnis/rector-config/compare/0.6.1...0.7.0
 [0.7.0]: https://github.com/ergebnis/rector-config/releases/tag/0.7.0
-[0.7.0...main]: https://github.com/ergebnis/rector-config/compare/0.7.0...main
+[0.7.0...0.8.0]: https://github.com/ergebnis/rector-config/compare/0.7.0...0.8.0
+[0.8.0]: https://github.com/ergebnis/rector-config/releases/tag/0.8.0
+[0.8.0...main]: https://github.com/ergebnis/rector-config/compare/0.8.0...main
 [40a25bc...0.1.0]: https://github.com/ergebnis/rector-config/compare/40a25bc...0.1.0
 
 [#3]: https://github.com/ergebnis/rector-config/pull/3
