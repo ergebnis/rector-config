@@ -505,7 +505,7 @@ final class Php80
                 Rector\TypeDeclaration\Rector\ClassMethod\PrivateMethodReturnTypeFromStrictNewArrayRector::class => true,
                 Rector\TypeDeclaration\Rector\ClassMethod\ReturnNeverTypeRector::class => false,
                 Rector\TypeDeclaration\Rector\ClassMethod\ReturnNullableTypeRector::class => false,
-                Rector\TypeDeclaration\Rector\ClassMethod\ReturnStaticDocblockToNativeStaticRector::class => false,
+                Rector\TypeDeclaration\Rector\ClassMethod\ReturnStaticDocblockToNativeStaticRector::class => true,
                 Rector\TypeDeclaration\Rector\ClassMethod\ReturnTypeFromGetRepositoryDocblockRector::class => true,
                 Rector\TypeDeclaration\Rector\ClassMethod\ReturnTypeFromReturnCastRector::class => true,
                 Rector\TypeDeclaration\Rector\ClassMethod\ReturnTypeFromReturnDirectArrayRector::class => true,

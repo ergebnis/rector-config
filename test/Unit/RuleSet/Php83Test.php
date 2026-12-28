@@ -565,7 +565,7 @@ final class Php83Test extends AbstractRuleSetTestCase
             Rector\TypeDeclaration\Rector\ClassMethod\PrivateMethodReturnTypeFromStrictNewArrayRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\ReturnNeverTypeRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\ReturnNullableTypeRector::class => false,
-            Rector\TypeDeclaration\Rector\ClassMethod\ReturnStaticDocblockToNativeStaticRector::class => false,
+            Rector\TypeDeclaration\Rector\ClassMethod\ReturnStaticDocblockToNativeStaticRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\ReturnTypeFromGetRepositoryDocblockRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\ReturnTypeFromReturnCastRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\ReturnTypeFromReturnDirectArrayRector::class => true,
