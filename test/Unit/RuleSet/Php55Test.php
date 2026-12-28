@@ -491,7 +491,7 @@ final class Php55Test extends AbstractRuleSetTestCase
             Rector\TypeDeclarationDocblocks\Rector\Property\MergePhpstanDocTagIntoNativeRector::class => true,
             Rector\TypeDeclaration\Rector\ArrowFunction\AddArrowFunctionReturnTypeRector::class => false,
             Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector::class => false,
-            Rector\TypeDeclaration\Rector\ClassLike\OwnClassNameToSelfRector::class => false,
+            Rector\TypeDeclaration\Rector\ClassLike\OwnClassNameToSelfRector::class => true,
             Rector\TypeDeclaration\Rector\ClassLike\OwnClassTypeToSelfRector::class => false,
             Rector\TypeDeclaration\Rector\ClassMethod\AddMethodCallBasedStrictParamTypeRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\AddParamArrayDocblockBasedOnCallableNativeFuncCallRector::class => true,
