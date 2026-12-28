@@ -492,7 +492,7 @@ final class Php72Test extends AbstractRuleSetTestCase
             Rector\TypeDeclaration\Rector\ArrowFunction\AddArrowFunctionReturnTypeRector::class => false,
             Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector::class => true,
             Rector\TypeDeclaration\Rector\ClassLike\OwnClassNameToSelfRector::class => true,
-            Rector\TypeDeclaration\Rector\ClassLike\OwnClassTypeToSelfRector::class => false,
+            Rector\TypeDeclaration\Rector\ClassLike\OwnClassTypeToSelfRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\AddMethodCallBasedStrictParamTypeRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\AddParamArrayDocblockBasedOnCallableNativeFuncCallRector::class => true,
             Rector\TypeDeclaration\Rector\ClassMethod\AddParamFromDimFetchKeyUseRector::class => true,
