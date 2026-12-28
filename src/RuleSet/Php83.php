@@ -160,7 +160,6 @@ final class Php83
                 Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPrivateMethodParameterRector::class => true,
                 Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPrivateMethodRector::class => true,
                 Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPromotedPropertyRector::class => true,
-                Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPublicMethodParameterRector::class => true,
                 Rector\DeadCode\Rector\ClassMethod\RemoveUselessAssignFromPropertyPromotionRector::class => true,
                 Rector\DeadCode\Rector\ClassMethod\RemoveUselessParamTagRector::class => true,
                 Rector\DeadCode\Rector\ClassMethod\RemoveUselessReturnExprInConstructRector::class => true,
@@ -212,7 +211,6 @@ final class Php83
                 Rector\EarlyReturn\Rector\Return_\PreparedValueToEarlyReturnRector::class => true,
                 Rector\Instanceof_\Rector\Ternary\FlipNegatedTernaryInstanceofRector::class => true,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DataProviderAnnotationToAttributeRector::class => true,
-                Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DataProviderAnnotationToCodeceptionAttributeRector::class => false,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DependsAnnotationWithValueToAttributeRector::class => true,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\TestWithAnnotationToAttributeRector::class => true,
                 Rector\PHPUnit\AnnotationsToAttributes\Rector\Class_\AnnotationWithValueToAttributeRector::class => [
@@ -323,7 +321,6 @@ final class Php83
                 Rector\PHPUnit\CodeQuality\Rector\MethodCall\ScalarArgumentToExpectedParamTypeRector::class => true,
                 Rector\PHPUnit\CodeQuality\Rector\MethodCall\SimplerWithIsInstanceOfRector::class => true,
                 Rector\PHPUnit\CodeQuality\Rector\MethodCall\SingleWithConsecutiveToWithRector::class => true,
-                Rector\PHPUnit\CodeQuality\Rector\MethodCall\StringCastAssertStringContainsStringRector::class => true,
                 Rector\PHPUnit\CodeQuality\Rector\MethodCall\UseSpecificWillMethodRector::class => true,
                 Rector\PHPUnit\CodeQuality\Rector\MethodCall\UseSpecificWithMethodRector::class => true,
                 Rector\PHPUnit\CodeQuality\Rector\MethodCall\WillReturnCallbackFallbackToReturnFalseRector::class => true,
