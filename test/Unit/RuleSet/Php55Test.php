@@ -82,7 +82,7 @@ final class Php55Test extends AbstractRuleSetTestCase
             Rector\CodeQuality\Rector\ClassMethod\ExplicitReturnNullRector::class => true,
             Rector\CodeQuality\Rector\ClassMethod\InlineArrayReturnAssignRector::class => true,
             Rector\CodeQuality\Rector\ClassMethod\OptionalParametersAfterRequiredRector::class => false,
-            Rector\CodeQuality\Rector\ClassMethod\RemoveReturnFromMagicSetRector::class => false,
+            Rector\CodeQuality\Rector\ClassMethod\RemoveReturnFromMagicSetRector::class => true,
             Rector\CodeQuality\Rector\Class_\ConvertStaticToSelfRector::class => true,
             Rector\CodeQuality\Rector\Class_\InlineConstructorDefaultToPropertyRector::class => true,
             Rector\CodeQuality\Rector\Class_\RemoveReadonlyPropertyVisibilityOnReadonlyClassRector::class => false,
