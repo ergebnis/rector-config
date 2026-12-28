@@ -93,7 +93,7 @@ final class Php56Test extends AbstractRuleSetTestCase
             Rector\CodeQuality\Rector\Expression\InlineIfToExplicitIfRector::class => true,
             Rector\CodeQuality\Rector\Foreach_\ForeachToInArrayRector::class => true,
             Rector\CodeQuality\Rector\Foreach_\SimplifyForeachToCoalescingRector::class => false,
-            Rector\CodeQuality\Rector\FuncCall\ArrayFilterPregMatchToBoolRector::class => false,
+            Rector\CodeQuality\Rector\FuncCall\ArrayFilterPregMatchToBoolRector::class => true,
             Rector\CodeQuality\Rector\FuncCall\ArrayMergeOfNonArraysToSimpleArrayRector::class => true,
             Rector\CodeQuality\Rector\FuncCall\ChangeArrayPushToArrayAssignRector::class => true,
             Rector\CodeQuality\Rector\FuncCall\CompactToVariablesRector::class => true,
