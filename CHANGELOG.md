@@ -13,6 +13,7 @@ For a full diff see [`0.8.0...main`][0.8.0...main].
 - Required `rector/rector:~2.9.8`, disabled `Rector\CodeQuality\Rector\ClassMethod\RemoveReturnFromMagicSetRector`, `Rector\CodeQuality\Rector\FuncCall\ArrayFilterPregMatchToBoolRector`, `Rector\CodeQuality\Rector\StmtsAwareInterface\MergeAssignAndCoalesceAssignRector`, `Rector\Codeception\Rector\ClassMethod\DataProviderAnnotationToCodeceptionAttributeRector`, `Rector\Pest\CodeQuality\Rector\Expression\ExpectCountToHaveCountRector`, `Rector\Pest\CodeQuality\Rector\Expression\ExpectIdenticalToToBeRector`, `Rector\Pest\CodeQuality\Rector\MethodCall\ToBeToSpecificMatcherRector`, `Rector\Pest\CodeQuality\Rector\MethodCall\ToEqualToToBeRector`, `Rector\TypeDeclaration\Rector\ClassLike\OwnClassNameToSelfRector`, `Rector\TypeDeclaration\Rector\ClassLike\OwnClassTypeToSelfRector`, and `Rector\TypeDeclaration\Rector\ClassMethod\ReturnStaticDocblockToNativeStaticRector`, and removed the deprecated `Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPublicMethodParameterRector`, `Rector\PHPUnit\AnnotationsToAttributes\Rector\ClassMethod\DataProviderAnnotationToCodeceptionAttributeRector`, and `Rector\PHPUnit\CodeQuality\Rector\MethodCall\StringCastAssertStringContainsStringRector` in all rule sets ([#116]), by [@localheinz]
 - Enabled `Rector\TypeDeclaration\Rector\ClassMethod\ReturnStaticDocblockToNativeStaticRector` in the rule sets for PHP 8.0 and above ([#117]), by [@localheinz]
 - Enabled `Rector\CodeQuality\Rector\ClassMethod\RemoveReturnFromMagicSetRector` in all rule sets ([#118]), by [@localheinz]
+- Enabled `Rector\CodeQuality\Rector\FuncCall\ArrayFilterPregMatchToBoolRector` in all rule sets ([#119]), by [@localheinz]
 
 ## [`0.8.0`][0.8.0]
 
@@ -182,5 +183,6 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [#116]: https://github.com/ergebnis/rector-config/pull/116
 [#117]: https://github.com/ergebnis/rector-config/pull/117
 [#118]: https://github.com/ergebnis/rector-config/pull/118
+[#119]: https://github.com/ergebnis/rector-config/pull/119
 
 [@localheinz]: https://github.com/localheinz
