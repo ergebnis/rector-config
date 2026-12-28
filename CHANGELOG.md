@@ -14,6 +14,7 @@ For a full diff see [`0.8.0...main`][0.8.0...main].
 - Enabled `Rector\TypeDeclaration\Rector\ClassMethod\ReturnStaticDocblockToNativeStaticRector` in the rule sets for PHP 8.0 and above ([#117]), by [@localheinz]
 - Enabled `Rector\CodeQuality\Rector\ClassMethod\RemoveReturnFromMagicSetRector` in all rule sets ([#118]), by [@localheinz]
 - Enabled `Rector\CodeQuality\Rector\FuncCall\ArrayFilterPregMatchToBoolRector` in all rule sets ([#119]), by [@localheinz]
+- Enabled `Rector\TypeDeclaration\Rector\ClassLike\OwnClassNameToSelfRector` in all rule sets ([#121]), by [@localheinz]
 
 ## [`0.8.0`][0.8.0]
 
@@ -184,5 +185,6 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [#117]: https://github.com/ergebnis/rector-config/pull/117
 [#118]: https://github.com/ergebnis/rector-config/pull/118
 [#119]: https://github.com/ergebnis/rector-config/pull/119
+[#121]: https://github.com/ergebnis/rector-config/pull/121
 
 [@localheinz]: https://github.com/localheinz
