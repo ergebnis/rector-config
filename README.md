@@ -104,7 +104,7 @@ return Config\Factory::fromRuleSet($ruleSet)
 +    ]);
 ```
 
-:exclamation: Avoid sets that overlap with the rule set, for example `withPhpSets()`, `withPreparedSets()`, or `withSets()` with a set from `Rector\Set\ValueObject\SetList` or `Rector\PHPUnit\Set\PHPUnitSetList`. `rector/rector` then warns on every run that rules are registered twice, and the set enables rules that the rule set disables on purpose. Use `withRules()` on the rule set and `withSkip()` on the `Rector\Configuration\RectorConfigBuilder` instead.
+❗ Avoid sets that overlap with the rule set, for example `withPhpSets()`, `withPreparedSets()`, or `withSets()` with a set from `Rector\Set\ValueObject\SetList` or `Rector\PHPUnit\Set\PHPUnitSetList`. `rector/rector` then warns on every run that rules are registered twice, and the set enables rules that the rule set disables on purpose. Use `withRules()` on the rule set and `withSkip()` on the `Rector\Configuration\RectorConfigBuilder` instead.
 
 ### Git
 
@@ -117,7 +117,7 @@ All configuration examples use the caching feature, and if you want to use it as
 
 ### Configuring a rule set that overrides rules
 
-:bulb: Optionally override rules from a rule set by passing a set of rules:
+💡 Optionally override rules from a rule set by passing a set of rules:
 
 ```diff
  <?php
@@ -156,11 +156,11 @@ Each rule passed to `withRules()` replaces the entry of the rule set as a whole,
 
 Passing a class that does not exist or is not a rule for `rector/rector`, `true` for a configurable rule, an array for a rule that is not configurable, or any value other than `true`, `false`, or an array throws an `Ergebnis\Rector\Config\Exception\InvalidRuleConfiguration` exception.
 
-:exclamation: Calling `withConfiguredRule()` on the `Rector\Configuration\RectorConfigBuilder` for a rule that the rule set already configures merges the configurations, so prefer `withRules()` on the rule set.
+❗ Calling `withConfiguredRule()` on the `Rector\Configuration\RectorConfigBuilder` for a rule that the rule set already configures merges the configurations, so prefer `withRules()` on the rule set.
 
 ### Configuring a rule set that skips rules for paths
 
-:bulb: Optionally skip rules for some paths with `withSkip()`:
+💡 Optionally skip rules for some paths with `withSkip()`:
 
 ```diff
  <?php
