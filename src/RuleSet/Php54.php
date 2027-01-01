@@ -51,6 +51,7 @@ final class Php54
                 ],
                 Rules\Files\RemoveAvoidableImportAliasRector::class => true,
                 Rules\PHPUnit\ReplaceTestAttributeWithTestPrefixRector::class => false,
+                Rules\Statements\Ifs\SplitGuardClauseByConditionRector::class => false,
                 Rector\CodeQuality\Rector\AssignOp\NewArrayItemConcatAssignToAssignRector::class => true,
                 Rector\CodeQuality\Rector\Assign\CombinedAssignRector::class => true,
                 Rector\CodeQuality\Rector\Attribute\ExplicitAttributeNamedArgsRector::class => false,
