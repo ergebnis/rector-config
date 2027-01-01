@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`0.10.0...main`][0.10.0...main].
 
+### Changed
+
+- Required `ergebnis/rector-rules:~1.26.1` ([#132]), by [@localheinz]
+
 ## [`0.10.0`][0.10.0]
 
 For a full diff see [`0.9.0...0.10.0`][0.9.0...0.10.0].
@@ -207,5 +211,6 @@ For a full diff see [`40a25bc...0.1.0`][40a25bc...0.1.0].
 [#122]: https://github.com/ergebnis/rector-config/pull/122
 [#123]: https://github.com/ergebnis/rector-config/pull/123
 [#131]: https://github.com/ergebnis/rector-config/pull/131
+[#132]: https://github.com/ergebnis/rector-config/pull/132
 
 [@localheinz]: https://github.com/localheinz
