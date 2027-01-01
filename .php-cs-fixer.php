@@ -17,10 +17,7 @@ use PhpCsFixer\Finder;
 
 $license = License\Type\MIT::markdown(
     __DIR__ . '/LICENSE.md',
-    License\Range::since(
-        License\Year::fromString('2026'),
-        new DateTimeZone('UTC'),
-    ),
+    License\Year::fromString('2026'),
     License\Holder::fromString('Andreas Möller'),
     License\Url::fromString('https://github.com/ergebnis/rector-config'),
 );
