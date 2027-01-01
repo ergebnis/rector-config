@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "715126a721c3354a35f0221b1ad8ab48",
+    "content-hash": "c7175e9bca4bd78a25316fe34cb8de54",
     "packages": [
         {
             "name": "ergebnis/rector-rules",
-            "version": "1.26.0",
+            "version": "1.26.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-rules.git",
-                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce"
+                "reference": "2f39fbe8126046b6fc1ff4522f88dea35a4f71a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/f1f0d91a9a19728002c6c57421606b39ceb943ce",
-                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce",
+                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/2f39fbe8126046b6fc1ff4522f88dea35a4f71a4",
+                "reference": "2f39fbe8126046b6fc1ff4522f88dea35a4f71a4",
                 "shasum": ""
             },
             "require": {
@@ -77,7 +77,7 @@
                 "security": "https://github.com/ergebnis/rector-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-rules"
             },
-            "time": "2027-01-01T17:44:22+00:00"
+            "time": "2027-01-01T22:18:01+00:00"
         },
         {
             "name": "nikic/php-parser",
