@@ -4,48 +4,50 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "17af16002ac894f8231f8a7d3a7af478",
+    "content-hash": "469a764b6c57a6fce95a2ddbbb42bc14",
     "packages": [
         {
             "name": "ergebnis/rector-rules",
-            "version": "1.22.2",
+            "version": "1.26.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-rules.git",
-                "reference": "794cdd8b3c158f545db9c63d0ad57cb73df001a9"
+                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/794cdd8b3c158f545db9c63d0ad57cb73df001a9",
-                "reference": "794cdd8b3c158f545db9c63d0ad57cb73df001a9",
+                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/f1f0d91a9a19728002c6c57421606b39ceb943ce",
+                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce",
                 "shasum": ""
             },
             "require": {
-                "nikic/php-parser": "^4.17.1 || ^5.0.0",
+                "ext-tokenizer": "*",
+                "nikic/php-parser": "^4.19.5 || ^5.10.0",
                 "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0",
-                "phpstan/phpstan": "^2.0.0",
-                "rector/rector": "^2.8.4"
+                "phpstan/phpstan": "^2.4.0",
+                "rector/rector": "^2.9.5"
             },
             "require-dev": {
-                "ergebnis/classy": "^3.1.0",
-                "ergebnis/composer-normalize": "^2.57.0",
-                "ergebnis/data-provider": "^3.7.1",
-                "ergebnis/license": "^2.9.0",
-                "ergebnis/php-cs-fixer-config": "^6.65.0",
-                "ergebnis/phpunit-slow-test-detector": "^2.27.0",
-                "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan-deprecation-rules": "^2.0.5",
-                "phpstan/phpstan-phpunit": "^2.1.2",
-                "phpstan/phpstan-strict-rules": "^2.1.1",
+                "ergebnis/classy": "^3.3.0",
+                "ergebnis/composer-normalize": "^2.59.0",
+                "ergebnis/data-provider": "^3.9.0",
+                "ergebnis/license": "^2.11.0",
+                "ergebnis/php-cs-fixer-config": "^6.69.1",
+                "ergebnis/phpunit-slow-test-detector": "^2.29.0",
+                "phpstan/extension-installer": "^1.4.4",
+                "phpstan/phpstan-deprecation-rules": "^2.0.7",
+                "phpstan/phpstan-phpunit": "^2.1.11",
+                "phpstan/phpstan-strict-rules": "^2.1.3",
                 "phpunit/phpunit": "^9.6.33",
                 "sebastian/diff": "^4.0.6",
+                "shipmonk/composer-dependency-analyser": "^1.8.4",
                 "symfony/filesystem": "^5.4.56 || ^6.4.50 || ^7.4.23 || ^8.1.11",
                 "symfony/finder": "^5.4.45"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "1.22-dev"
+                    "dev-main": "1.26-dev"
                 },
                 "composer-normalize": {
                     "indent-size": 2,
@@ -75,7 +77,7 @@
                 "security": "https://github.com/ergebnis/rector-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-rules"
             },
-            "time": "2026-11-28T10:36:28+00:00"
+            "time": "2027-01-01T17:44:22+00:00"
         },
         {
             "name": "nikic/php-parser",
