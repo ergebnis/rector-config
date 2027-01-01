@@ -4,13 +4,13 @@
 
 The following versions of `ergebnis/rector-config` have active support:
 
-- `^0.10.0`
+- `^0.10.1`
 
 ## Unsupported Versions
 
 The following versions of `ergebnis/rector-config` have reached their end of life:
 
-- `<0.10.0`
+- `<0.10.1`
 
 ## Reporting a Vulnerability
 
